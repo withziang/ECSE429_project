@@ -76,6 +76,18 @@ Start the REST API first. Then:
 
 `mvn test` reports 16 failures: these are the intentional `[Expected, fails]` tests from Part A. All story tests pass.
 
+## Running the Performance Experiments (Part C)
+
+Restart the REST API before each experiment so every run starts from the same state. Then run one resource
+(`todos`, `projects` or `categories`):
+```
+mvn test-compile exec:java -Dexec.mainClass=performance.PerformanceExperiment -Dexec.classpathScope=test -Dexec.args=todos
+```
+The experiment fills the system with 0, 100, 500, 1,000, 2,500, 5,000 and 10,000 objects with random data. At each
+count it adds, changes and deletes 50 objects one at a time and records the average time of each operation, with
+the machine's CPU use and free memory sampled twice a second. Results go to `performance-results/<resource>.csv`
+(`resource,operation,objectCount,timeMs,cpuPercent,freeMemoryMb`). Every object it creates is deleted at the end.
+
 ## Test Organization
 
 The suite is organized by API resource, one test class per endpoint group, with shared code in `common/`.
