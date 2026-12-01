@@ -88,6 +88,12 @@ count it adds, changes and deletes 50 objects one at a time and records the aver
 the machine's CPU use and free memory sampled twice a second. Results go to `performance-results/<resource>.csv`
 (`resource,operation,objectCount,timeMs,cpuPercent,freeMemoryMb`). Every object it creates is deleted at the end.
 
+On Linux, `performance-results/run_with_monitoring.sh <resource>` starts a fresh server, runs the experiment and logs
+`vmstat` (whole machine) and `pidstat` (server process) to `performance-results/monitoring/`.
+
+Charts: `python performance-results/make_charts.py` (needs matplotlib) draws transaction time, CPU use and free memory
+for every CSV present into `performance-results/charts/`.
+
 ## Test Organization
 
 The suite is organized by API resource, one test class per endpoint group, with shared code in `common/`.

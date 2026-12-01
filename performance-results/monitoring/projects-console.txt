@@ -1,0 +1,9 @@
+projects:     0 objects | add  1.024 ms | change  1.443 ms | delete  0.861 ms | CPU  55.6 % | free memory 352 MB
+projects:   100 objects | add  1.395 ms | change  1.141 ms | delete  0.619 ms | CPU  73.7 % | free memory 303 MB
+projects:   500 objects | add  1.413 ms | change  1.564 ms | delete  1.227 ms | CPU  57.5 % | free memory 356 MB
+projects:  1000 objects | add  1.208 ms | change  1.144 ms | delete  0.964 ms | CPU  61.5 % | free memory 321 MB
+projects:  2500 objects | add  0.805 ms | change  1.423 ms | delete  1.837 ms | CPU  59.0 % | free memory 326 MB
+projects:  5000 objects | add  1.019 ms | change  1.538 ms | delete  2.295 ms | CPU  65.8 % | free memory 352 MB
+projects: 10000 objects | add  0.499 ms | change  1.607 ms | delete  2.918 ms | CPU  58.9 % | free memory 356 MB
+Deleting the 10000 projects created by the experiment
+Wrote /home/opc/workspace/ECSE429/project/ECSE429_project/performance-results/projects.csv
