@@ -89,10 +89,15 @@ the machine's CPU use and free memory sampled twice a second. Results go to `per
 (`resource,operation,objectCount,timeMs,cpuPercent,freeMemoryMb`). Every object it creates is deleted at the end.
 
 On Linux, `performance-results/run_with_monitoring.sh <resource>` starts a fresh server, runs the experiment and logs
-`vmstat` (whole machine) and `pidstat` (server process) to `performance-results/monitoring/`.
+`vmstat` (whole machine) and `pidstat` (server process) to `performance-results/monitoring/`. On Windows,
+`performance-results/run_with_monitoring.ps1 <resource>` does the same with `typeperf` (whole machine) and a
+once-a-second log of the server process's CPU and memory. Windows blocks scripts by default, so run it with:
+```
+powershell -ExecutionPolicy Bypass -File performance-results/run_with_monitoring.ps1 todos
+```
 
-Charts: `python performance-results/make_charts.py` (needs matplotlib) draws transaction time, CPU use and free memory
-for every CSV present into `performance-results/charts/`.
+Charts: `python performance-results/make_charts.py` (needs matplotlib) draws transaction time, CPU use, free memory
+and the server process for every experiment into `performance-results/charts/`.
 
 ## Test Organization
 

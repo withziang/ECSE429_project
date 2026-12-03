@@ -1,0 +1,11 @@
+Valid Model Names -model=
+todoManager
+Model todoManager : Number of app versions available (e.g. -version=2, -versionName=profile1) are: 4
+1 - v0 : prototype
+2 - v1 : non compressed relationships with guids
+3 - v2 : compressed relationships with guids
+4 - v3 : compressed relationships with ids
+Using model todoManager
+Will configure app as release version v3 : compressed relationships with ids 
+Running on 4567
+ e.g. http://localhost:4567
