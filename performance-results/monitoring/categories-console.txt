@@ -1,0 +1,9 @@
+categories:     0 objects | add  1.814 ms | change  1.645 ms | delete  1.293 ms | CPU  27.9 % | free memory 6796 MB
+categories:   100 objects | add  2.090 ms | change  2.274 ms | delete  1.690 ms | CPU  30.1 % | free memory 6795 MB
+categories:   500 objects | add  2.244 ms | change  3.417 ms | delete  2.444 ms | CPU  27.0 % | free memory 6795 MB
+categories:  1000 objects | add  2.567 ms | change  2.785 ms | delete  2.998 ms | CPU  37.2 % | free memory 6789 MB
+categories:  2500 objects | add  1.232 ms | change  1.577 ms | delete  1.826 ms | CPU  45.1 % | free memory 6766 MB
+categories:  5000 objects | add  0.685 ms | change  1.159 ms | delete  1.630 ms | CPU  38.5 % | free memory 6751 MB
+categories: 10000 objects | add  0.838 ms | change  1.636 ms | delete  2.183 ms | CPU  26.2 % | free memory 6734 MB
+Deleting the 10000 categories created by the experiment
+Wrote /mnt/c/Users/there/Downloads/ECSE429_project/performance-results/categories.csv

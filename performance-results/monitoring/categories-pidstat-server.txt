@@ -1,0 +1,145 @@
+Linux 6.6.87.1-microsoft-standard-WSL2 (Steven) 	12/02/26 	_x86_64_	(8 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:37     1000      6490    1.00    0.00    0.00    0.00    1.00     3     33.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:38     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:39     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:40     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:41     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:42     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:43     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:44     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:45     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:46     1000      6490    0.00    0.00    0.00    0.00    0.00     3      0.00      0.00 5648156   66688   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:47     1000      6490    2.00    1.00    0.00    0.00    3.00     3     34.00      0.00 5648156   66816   0.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:48     1000      6490   19.00    1.00    0.00    0.00   20.00     3    877.00      2.00 5648156   70400   0.88  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:49     1000      6490  147.00   37.00    0.00    0.00  184.00     3   5765.00      0.00 6180664   88336   1.11  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:50     1000      6490  151.00   17.00    0.00    0.00  168.00     3   1262.00      0.00 6180664   93584   1.17  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:51     1000      6490   77.00   12.00    0.00    0.00   89.00     3   1853.00      0.00 6180664   99860   1.25  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:52     1000      6490  113.00   18.00    0.00    0.00  131.00     3   6035.00      0.00 6180664  122288   1.54  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:53     1000      6490  126.00   21.00    0.00    0.00  147.00     3   5299.00      0.00 6247224  132112   1.66  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:54     1000      6490   96.00   13.00    0.00    0.00  109.00     3   1041.00      0.00 6247224  132692   1.67  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:55     1000      6490  140.00   18.00    0.00    0.00  158.00     3   2294.00      0.00 6247224  137936   1.73  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:56     1000      6490  158.00   28.00    0.00    0.00  186.00     3   8194.00      0.00 6247224  163388   2.05  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:57     1000      6490  105.00   12.00    0.00    0.00  117.00     3     36.00      0.00 6247224  163516   2.05  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:58     1000      6490   93.00   18.00    0.00    0.00  111.00     3     19.00      0.00 6247224  163516   2.05  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:04:59     1000      6490  180.20   29.70    0.00    0.00  209.90     3   1663.37      0.00 6247224  169916   2.13  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:00     1000      6490   96.00   16.00    0.00    0.00  112.00     3    186.00      0.00 6247224  170684   2.14  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:01     1000      6490  228.71   49.50    0.00    0.00  278.22     3   4845.54      0.00 6247224  184016   2.31  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:02     1000      6490  223.76   33.66    0.00    0.00  257.43     3    617.82      0.00 6247224  186576   2.34  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:03     1000      6490  196.00   24.00    0.00    0.00  220.00     3    129.00      0.00 6247224  187216   2.35  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:04     1000      6490   44.00   22.00    0.00    0.00   66.00     3    593.00      0.00 6247224  189520   2.38  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:05     1000      6490  115.00   21.00    0.00    0.00  136.00     3   3902.00      0.00 6247224  188160   2.36  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:06     1000      6490  123.00   16.00    0.00    0.00  139.00     3   2011.00      0.00 6247224  194304   2.44  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:07     1000      6490   82.00   15.00    0.00    0.00   97.00     3    153.00      0.00 6247224  195072   2.45  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:08     1000      6490   63.00   20.00    0.00    0.00   83.00     3     52.00      0.00 6247224  195200   2.45  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:09     1000      6490   28.00   21.00    0.00    0.00   49.00     3     92.00      0.00 6247224  195456   2.45  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:10     1000      6490   24.00   22.00    0.00    0.00   46.00     3      0.00      0.00 6247224  195456   2.45  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:11     1000      6490   31.00   20.00    0.00    0.00   51.00     3    994.00      0.00 6247224  191248   2.40  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:12     1000      6490  111.00   11.00    0.00    0.00  122.00     3   1370.00      0.00 6247224  196240   2.46  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:13     1000      6490   78.00    6.00    0.00    0.00   84.00     3   6457.00      0.00 6247224  222096   2.79  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:14     1000      6490   74.00    9.00    0.00    0.00   83.00     3      7.00      0.00 6247224  222096   2.79  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:15     1000      6490   74.00   12.00    0.00    0.00   86.00     3   1092.00      0.00 6247224  225296   2.83  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:16     1000      6490   74.00    6.00    0.00    0.00   80.00     3    279.00      0.00 6247224  226448   2.84  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:17     1000      6490   76.00    6.00    0.00    0.00   82.00     3     69.00      0.00 6247224  226832   2.85  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:18     1000      6490   75.00    5.00    0.00    0.00   80.00     3     64.00      0.00 6247224  226832   2.85  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:19     1000      6490   67.00    9.00    0.00    0.00   76.00     3     77.00      0.00 6247224  227088   2.85  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:20     1000      6490   62.00   12.00    0.00    0.00   74.00     3    121.00      0.00 6247224  227728   2.86  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:21     1000      6490   64.00    8.00    0.00    0.00   72.00     3     80.00      0.00 6247224  227728   2.86  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:22     1000      6490   56.00   13.00    0.00    0.00   69.00     3     56.00      0.00 6247224  227856   2.86  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:23     1000      6490   52.00   11.00    0.00    0.00   63.00     3     52.00      0.00 6247224  228496   2.87  java
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:05:24     1000      6490   49.00   13.00    0.00    0.00   62.00     3     24.00      0.00 6247224  228496   2.87  java
